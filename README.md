@@ -1,10 +1,48 @@
-# Emotionally-Informed Representation Learning for Cross-Domain Mental Health Risk Modeling
+# Human-Centered AI: Emotionally-Informed Representation Learning
 
-Research framework exploring emotionally-informed latent representations for the transferable analysis of complex human phenomena through geometry, topology, transfer learning, and representation learning.
+Transferable NLP Representations for Mental Health Analytics and Human-Centered AI
 
 <p align="center">
   <img src="./assets/research_framework.png" width="900">
 </p>
+
+---
+
+# Executive Summary
+
+This research explores how emotional information can be integrated into representation learning to improve robustness, transferability, and interpretability of AI systems.
+
+The objective is to develop emotionally-informed latent spaces capable of preserving meaningful semantic and emotional structure while improving representation stability under domain shift.
+
+The work combines NLP, representation learning, transfer learning, geometric analysis, topological analysis, and explainable AI principles to investigate how emotionally-informed representations behave across heterogeneous domains.
+
+Potential applications extend beyond mental health analytics and include transfer learning, human-centered AI, explainable AI systems, behavioral modeling, and decision-support applications.
+
+---
+
+# Industry Relevance
+
+The methods explored in this research have potential applications in:
+
+- Natural Language Processing (NLP)
+- Transfer Learning
+- Explainable AI
+- Human-Centered AI
+- Behavioral Analytics
+- Risk Modeling
+- Decision Support Systems
+- Low-Resource Domain Adaptation
+- Knowledge Discovery Systems
+
+The objective is to understand how richer latent representations can improve model robustness, explainability, and transferability across different operational environments.
+
+---
+
+# Research Strategy
+
+Rather than assuming existing representation-learning approaches are insufficient, this research first evaluates semantic, emotional, and hybrid representations under identical experimental conditions.
+
+The objective is to determine whether emotionally-informed representations truly offer measurable advantages in transferability, stability, or structural preservation before proposing additional representation mechanisms.
 
 ---
 
@@ -247,6 +285,14 @@ Supporting data-driven decision-making using emotionally-informed representation
 
 ---
 
+# Research Hypothesis and Future Direction
+
+A central question explored by this research is whether emotionally-informed representations preserve meaningful structure under domain shift more effectively than purely semantic representations.
+
+An emerging direction is the study of joint semantic-affective representations where emotional information remains explicitly linked to contextual meaning rather than being treated as an independent signal. Such representations may provide improved transferability, interpretability, and robustness across heterogeneous domains.
+
+---
+
 ## Current Status
 
 This repository documents ongoing doctoral research focused on emotionally-informed latent representations for the analysis of complex human phenomena.
@@ -314,11 +360,48 @@ The objective of this repository is to communicate the conceptual, methodologica
 
 ---
 
+## Skills Demonstrated
+
+### Artificial Intelligence
+
+- Deep Learning
+- Representation Learning
+- Variational Autoencoders (VAE)
+- Transfer Learning
+
+### Natural Language Processing
+
+- Semantic Embeddings
+- Sentence Representation
+- Emotion Modeling
+- Cross-Domain NLP
+
+### Explainable AI
+
+- Latent Space Analysis
+- Interpretability
+- Human-Centered AI
+
+### Mathematical Analysis
+
+- Geometric Learning
+- Topological Data Analysis
+- Distance Preservation
+- Latent Space Characterization
+
+### Research & Experimental Design
+
+- Domain Adaptation
+- Transferability Evaluation
+- Experimental Methodology
+- Statistical Validation
+
+---
+
 ## Author
 
 Marco Arciba
 
-**Data Scientist | Forecasting & Advanced Analytics | AI & Business Intelligence**
+**Senior Data Scientist | Forecasting, Decision Science, Industrial AI & Optimization**
 
 *Turning Data into Business Decisions*
-
